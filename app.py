@@ -141,6 +141,7 @@ if page == "Home":
     else:
         st.success("The baseline model is ready. Open Review Analysis to test a review.")
 
+
 elif page == "Review Analysis":
     st.subheader("Analyze one customer review")
     review = st.text_area("Enter a product review", placeholder="Example: The product quality is excellent and delivery was fast...", height=140)
